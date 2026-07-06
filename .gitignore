@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+*.local
+.claude
+
+# Artefactos de compilación de TypeScript (se regeneran con tsc/vite build)
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Certificados TLS autofirmados (no se versionan)
+nginx/certs/*.pem
+nginx/certs/*.key
+nginx/certs/*.crt
+
+.env
+.env.local
